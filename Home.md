@@ -10,6 +10,6 @@ The steps are documented here:
 
 Download a release over here:
 
-## [Releases](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/releases)
+[Releases](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/releases)
 
 
