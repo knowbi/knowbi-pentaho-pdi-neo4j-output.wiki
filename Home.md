@@ -8,8 +8,6 @@ The steps are documented here:
 * [Neo4j Cypher](Neo4j-Cypher)
 * [Neo4j Graph Output](Neo4j-Graph-Output)
 
-Download a release over here:
-
-[Releases](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/releases)
+Download a release over here: [Releases](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/releases)
 
 
