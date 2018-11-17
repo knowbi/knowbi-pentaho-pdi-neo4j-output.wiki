@@ -11,6 +11,6 @@ The steps are documented here:
 Download a release over here: [Releases](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/releases)
 
 
-NOTE: Neo4j drivers are connection pooling for performance. If you want to clean them up at the end of a top level job or transformation, please set variable NEO4J_CLEANUP_DRIVERS to Y or true.
+**NOTE**: Neo4j drivers are connection pooling for performance. If you want to clean them up at the end of a top level job or transformation, please set variable NEO4J_CLEANUP_DRIVERS to Y or true.
 
 
