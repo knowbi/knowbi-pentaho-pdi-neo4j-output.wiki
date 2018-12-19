@@ -8,6 +8,10 @@ You can update one node or two nodes and a relationship.
 Nodes and relationships can have properties and the appropriate MERGE statements will be generated based on the information you provided.
 Make use of the "Get fields" buttons on the right hand side of the dialog to prevent you from having to type too much.
 
+# Labels
+
+You can get one node labels from a list of fields or you can use static values (with optionally variables). If you specify both the static value will be used if the field value is null.  A label will not be used for the node if the label is null or empty.     
+
 # Notable options: 
 
 - Batch size : for better performance the step will group records together in a single transaction
