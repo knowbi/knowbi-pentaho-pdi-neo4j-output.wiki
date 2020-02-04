@@ -9,8 +9,7 @@ In that same Spoon menu you can also find the metastore browser with which you c
 
 # The Dialog
 
-![image](https://user-images.githubusercontent.com/1724620/73758868-751b0800-476b-11ea-9c3d-fbdde7a4fe9c.png)
-
+![image](https://user-images.githubusercontent.com/1724620/73759146-caefb000-476b-11ea-9251-05cefe0b2456.png)
 # The options
 
 * Connection name : The name of a connection uniquely identifying it
