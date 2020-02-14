@@ -2,7 +2,7 @@
 
 Connections can be created and edited using the New and Edit buttons to the right of every connection line on the various Neo4j dialogs:
 
-![image](https://user-images.githubusercontent.com/1724620/73758594-16ee2500-476b-11ea-96fb-46ad664e6b44.png)
+![image](https://user-images.githubusercontent.com/1724620/74524885-2bc37900-4f20-11ea-9dc0-a16bdad40e71.png)
 
 You can also access connections using the Neo4j menu in Spoon with the Create/Edit/Delete options.
 In that same Spoon menu you can also find the metastore browser with which you can see the connections and force-delete them if needed.
@@ -16,12 +16,14 @@ In that same Spoon menu you can also find the metastore browser with which you c
 * Connection name : The name of a connection uniquely identifying it
 * Server or IP Address: The IP address or hostname used to reach the Neo4j server.  If you have more than one server address to specify, use a comma separated list of hosts.
 * Database Name (4.0) : The database to use (defaults to `neo4j`). A feature available on plugins version 5.0 or higher against Neo4j server 4.0 or higher.
+* Version 4 database? : Enable this option to help us generate the most optimized Cypher for you.
 * Bolt port: the Neo4j Bolt protocol port, default is 7687
 * Browser port: information only.  The port on which the Neo4j browser runs
 * Use routing: enable this option to use the bolt+routing protocol. 
 * Routing policy: The bolt+routing policy to use
 * Username: the Neo4j database user to log in with
 * Password: the password to use
+* Use encryption? : Unless you generated and configured the correct SSL keys, disable this.  Make sure to check our [v4 upgrade notes](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/wiki/Upgrading-to-Neo4j-server-4.0.0)
 
 # The advanced options
 
