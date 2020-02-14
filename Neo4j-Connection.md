@@ -2,14 +2,14 @@
 
 Connections can be created and edited using the New and Edit buttons to the right of every connection line on the various Neo4j dialogs:
 
-![image](https://user-images.githubusercontent.com/1724620/74524885-2bc37900-4f20-11ea-9dc0-a16bdad40e71.png)
+![image](https://user-images.githubusercontent.com/1724620/73758594-16ee2500-476b-11ea-96fb-46ad664e6b44.png)
 
 You can also access connections using the Neo4j menu in Spoon with the Create/Edit/Delete options.
 In that same Spoon menu you can also find the metastore browser with which you can see the connections and force-delete them if needed.
 
 # The Dialog
 
-![image](https://user-images.githubusercontent.com/1724620/73759146-caefb000-476b-11ea-9251-05cefe0b2456.png)
+![image](https://user-images.githubusercontent.com/1724620/74524885-2bc37900-4f20-11ea-9dc0-a16bdad40e71.png)
 
 # The options
 
