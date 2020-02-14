@@ -9,6 +9,8 @@ In that same Spoon menu you can also find the metastore browser with which you c
 
 # The Dialog
 
+**DONT'T PANIC**: most of the options you don't need and most like never will need.  
+
 ![image](https://user-images.githubusercontent.com/1724620/74524885-2bc37900-4f20-11ea-9dc0-a16bdad40e71.png)
 
 # The options
