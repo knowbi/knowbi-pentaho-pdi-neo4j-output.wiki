@@ -5,10 +5,7 @@ The model is for now defined locally but the goal is to have this done elsewhere
 The algorithm used takes null values for fields mapped to primary properties of nodes into account and will not merge on these nodes and will not create or update relationships to it.
 
 # Limitations
-* This step works fine but is "Work in progress"
-* Relationship properties aren't supported yet.
 * Updates across unknown nodes ()--() are not yet supported
-* Property names need to be remembered (auto-complete is not yet working)
 
 # Notable options
 
